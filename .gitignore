@@ -1,0 +1,21 @@
+# === AgntID submission repo: deny-by-default, publish only safe artifacts ===
+# Ignore everything by default, then un-ignore the known-clean files.
+*
+
+# Allow the submission artifacts (verified free of secrets)
+!.gitignore
+!PROJECT_DESCRIPTION.md
+!SUBMISSION_NOTE.md
+!JUDGE_SUMMARY.md
+!demo_transcript.txt
+!demo_reporting_decisions.png
+!agntid-hackathon-submission.zip
+
+# Never commit these (secrets / internal / env), even if un-ignored above:
+cred.txt
+HANDOFF.md
+agntid-context.md
+*.env
+.env*
+.playwright-mcp/
+__pycache__/
